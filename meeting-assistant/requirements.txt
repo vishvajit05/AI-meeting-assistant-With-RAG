@@ -1,0 +1,12 @@
+faster-whisper>=1.1
+av>=11,<19
+pyannote.audio>=4.0
+sentence-transformers
+chromadb
+ollama
+streamlit
+reportlab>=4.4
+uharfbuzz
+psycopg[binary]
+numpy
+pytest
